@@ -48,7 +48,7 @@ Clone the repository and set up the environment as follows:
 
 ```
 # Make conda environment
-conda create -n DTWAiF python=3.11 -y
+conda create -n DTWAiF python=3.8 -y
 conda activate DTWAiF
 
 # Install dependencies
