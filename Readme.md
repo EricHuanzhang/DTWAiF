@@ -71,6 +71,17 @@ sh ./scripts/multivariate_detection/detect_score/Genesis_script/DTWAiF.sh
 
 
 
+## Fig. 1 simulation
+
+The folder `./fig1_release` contains the code and data for the motivation simulation in Fig. 1 of the paper. It is a controlled synthetic study with a fixed, parameter-free attention, not a trained DTWAiF model, and shows that cross-channel attention computed from wavelet approximation coefficients changes much less under fast perturbations than attention computed from full-band signals. It only requires numpy, PyWavelets, and matplotlib. See [fig1_release/README.md](fig1_release/README.md) for the simulation design and file descriptions.
+
+```
+python fig1_release/draw_fig1.py         # plot Fig. 1 from the released data
+python fig1_release/fig1_simulation.py   # rerun the simulation
+```
+
+
+
 ## Acknowledgement
 
 We sincerely appreciate the following GitHub repositories for their valuable contributions:

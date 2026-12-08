@@ -1,0 +1,69 @@
+{
+  "seed": 20260908,
+  "replicates": 96,
+  "methods": [
+    "full",
+    "coarse"
+  ],
+  "kinds": [
+    "fast",
+    "broadband",
+    "slow"
+  ],
+  "wavelet": "db4",
+  "level": 3,
+  "mode": "symmetric",
+  "beta": 4.0,
+  "length": 256,
+  "example_rms": 0.75,
+  "groups": [
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      3,
+      5,
+      6
+    ]
+  ],
+  "channel_order_from_previous_ids": [
+    1,
+    2,
+    4,
+    3,
+    5,
+    6
+  ],
+  "coarse_rho_12": 0.9975424757785136,
+  "coarse_rho_13": 0.0011124914212832248,
+  "example_relative_drift": [
+    0.26156877905174286,
+    0.0033391324328605272
+  ],
+  "maximum_attention_change": 0.18209196354556784,
+  "endpoint_mean_drift": {
+    "fast": [
+      0.7623271017503784,
+      0.026424472809970127
+    ],
+    "broadband": [
+      0.7667661742809239,
+      0.22356349360968464
+    ],
+    "slow": [
+      1.008934595395773,
+      1.0093536470889763
+    ]
+  },
+  "checks": {
+    "roundtrip_error": 1.1102230246251565e-15,
+    "fullband_AV_error": 1.3322676295501878e-15
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "PyWavelets": "1.5.0"
+  },
+  "scope": "Synthetic fixed-mask attention; figure focuses on fast perturbations. Broadband and slow controls retained in data. Not a trained DTWAiF result."
+}
